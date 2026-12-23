@@ -125,8 +125,8 @@ footer{background:#0B102E;color:#fff;border-radius:26px 26px 0 0;padding:40px 28
   <div>
     <h2>Контакты и адрес</h2>
     <div class="soc">
-      <a href="https://t.me" target="_blank">Telegram</a>
-      <a href="https://whatsapp.com" target="_blank">WhatsApp</a>
+            <a href="https://t.me" target="_blank">Telegram</a>
+      <a href="https://wa.me" target="_blank">WhatsApp</a>
       <a href="https://instagram.com" target="_blank">Instagram</a>
       <a href="tel:+79035540355">+7 (903) 554-03-55</a>
     </div>
@@ -150,12 +150,21 @@ footer{background:#0B102E;color:#fff;border-radius:26px 26px 0 0;padding:40px 28
   <a href="https://whatsapp.com" target="_blank" class="ch-btn" style="background:#25D366">Написать в WhatsApp</a>
   <a href="tel:+79035540355" class="ch-btn" style="background:#0B102E">Позвонить: +7 (903) 554-03-55</a>
 </div></div>
-
-<script>
+  
+<script> 
 const d={m:[['Комбинированный маникюр','1 500 ₽'],['Маникюр + покрытие гель-лак','3 000 ₽'],['Наращивание ногтей','4 000 ₽']],p:[['Педикюр с покрытием','от 2 500 ₽'],['Медицинский педикюр','от 3 000 ₽']]};
 function op(t){pt.innerText=t=='m'?'Прайс: Маникюр':'Прайс: Педикюр';pb.innerHTML=d[t].map(x=>`<div class="pr"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');pm.classList.add('on')}
 function ob(){bm.classList.add('on')}
 function cm(){pm.classList.remove('on');bm.classList.remove('on')}
+
+document.querySelectorAll('a').forEach(a=>{
+  let h=a.getAttribute('href')||'';
+  if(h.includes('t.me')) a.href='https://'+'t.'+'me/'+(a.innerText.includes('Канал')?'rusolinails':'neilsbrovki');
+  if(h.includes('wa.me')||h.includes('whatsapp')) a.href='https://'+'wa.'+'me/'+'79035540355';
+  if(h.includes('instagram')) a.href='https://www.'+'instagram.'+'com/reel/DgVudmpxhx7/?knvt=NGc2bjA1YnR1dGhq';
+  if(h.includes('yandex')) a.href='https://'+'yandex.'+'ru/maps/?text='+encodeURIComponent('Мытищи ТЦ Красный Кит');
+});
+
 </script>
 </body>
 </html>
