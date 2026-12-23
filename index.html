@@ -159,7 +159,7 @@ function cm(){pm.classList.remove('on');bm.classList.remove('on')}
 
 document.querySelectorAll('a').forEach(a=>{
   let h=a.getAttribute('href')||'';
-  if(h.includes('t.me')) a.href='https://'+'t.'+'me/'+(a.innerText.includes('Канал')?'rusolinails':'neilsbrovki');
+  if(h.includes('t.me')) a.href='https://'+'t.'+'me/'+(a.textContent.toLowerCase().includes('канал')?'rusolinails':'neilsbrovki');
   if(h.includes('wa.me')||h.includes('whatsapp')) a.href='https://'+'wa.'+'me/'+'79035540355';
   if(h.includes('instagram')) a.href='https://www.'+'instagram.'+'com/reel/DgVudmpxhx7/?knvt=NGc2bjA1YnR1dGhq';
   if(h.includes('yandex')) a.href='https://'+'yandex.'+'ru/maps/?text='+encodeURIComponent('Мытищи ТЦ Красный Кит');
