@@ -166,16 +166,14 @@ document.querySelectorAll('a').forEach(a=>{
 });
 </script>
 <script>
-const map = {
-  'Без названия (2).jpg': 'new1.jpg',
-  'Без названия (4).jpg': 'new2.jpg',
-  'Без названия (5).jpg': 'new3.jpg',
-  'Без названия (7).jpg': 'new4.jpg'
-};
-document.querySelectorAll('img').forEach(img => {
-  const src = decodeURIComponent(img.getAttribute('src') || '');
-  if (map[src]) img.src = map[src];
-});
+const imgs = document.querySelectorAll('.pg img');
+if (imgs[1]) imgs[1].src = 'new1.jpg';
+if (imgs[3]) imgs[3].src = 'new2.jpg';
+if (imgs[4]) imgs[4].src = 'new3.jpg';
+if (imgs[5]) imgs[5].src = 'new4.jpg';
+
+const cardImg = document.querySelector('.pimg img');
+if (cardImg) cardImg.src = 'new2.jpg';
 
 d.m = [
   ["Комбинированный маникюр", "1 500 ₽"],
