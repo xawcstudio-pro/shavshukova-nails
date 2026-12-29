@@ -165,6 +165,28 @@ document.querySelectorAll('a').forEach(a=>{
   if(h.includes('yandex')) a.href='https://'+'yandex.'+'ru/maps/?text='+encodeURIComponent('Мытищи ТЦ Красный Кит');
 });
 
+<script>
+const map = {
+  'Без названия (2).jpg': 'new1.jpg',
+  'Без названия (4).jpg': 'new2.jpg',
+  'Без названия (5).jpg': 'new3.jpg',
+  'Без названия (7).jpg': 'new4.jpg'
+};
+document.querySelectorAll('img').forEach(img => {
+  const src = decodeURIComponent(img.getAttribute('src') || '');
+  if (map[src]) img.src = map[src];
+});
+
+p.m = [
+  ["Комбинированный маникюр", "1 500 ₽"],
+  ["Маникюр + покрытие гель-лак", "3 000 ₽"],
+  ["Наращивание ногтей", "5 000 ₽"],
+  ["Дизайн", "от 50 ₽"]
+];
+p.p = [
+  ["Педикюр с покрытием", "от 3 000 ₽"],
+  ["Медицинский педикюр", "3 500 ₽"]
+];
 </script>
 </body>
 </html>
